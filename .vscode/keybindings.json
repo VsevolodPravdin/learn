@@ -1,0 +1,6 @@
+[
+  {
+    "key": "ctrl+alt+enter",
+    "command": "code-runner.run"
+  }
+]

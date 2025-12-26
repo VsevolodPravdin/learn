@@ -1,0 +1,65 @@
+{
+  "name": "Codespaces: All-in-one (C/C++/C#/Java/JS/Go/Pascal/Python) + Run Button + Ctrl+Alt+Enter + Live Share + High Contrast",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    },
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "lts"
+    },
+    "ghcr.io/devcontainers/features/go:1": {
+      "version": "1.22"
+    },
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "17"
+    },
+    "ghcr.io/devcontainers/features/dotnet:2": {
+      "version": "8.0"
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y build-essential clang cmake gdb fpc && chmod +x .vscode/run-active.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vsliveshare.vsliveshare",
+        "ms-vscode.cpptools",
+        "ms-dotnettools.csharp",
+        "vscjava.vscode-java-pack",
+        "golang.Go",
+        "ms-python.python",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "alefragnani.pascal",
+        "coolchyni.fpctoolkit",
+        "esbenp.prettier-vscode",
+        "formulahendry.code-runner"
+      ],
+      "settings": {
+        "workbench.colorTheme": "Default High Contrast",
+        "workbench.preferredHighContrastColorTheme": "Default High Contrast",
+        "editor.fontSize": 20,
+        "terminal.integrated.fontSize": 18,
+        "window.zoomLevel": 1,
+        "editor.minimap.enabled": false,
+        "editor.accessibilitySupport": "on",
+        "code-runner.runInTerminal": true,
+        "code-runner.saveFileBeforeRun": true,
+        "code-runner.clearPreviousOutput": true,
+        "code-runner.ignoreSelection": true,
+        "code-runner.fileDirectoryAsCwd": false,
+        "code-runner.cwd": "${workspaceFolder}",
+        "code-runner.executorMap": {
+          "c": "bash .vscode/run-active.sh",
+          "cpp": "bash .vscode/run-active.sh",
+          "java": "bash .vscode/run-active.sh",
+          "javascript": "bash .vscode/run-active.sh",
+          "go": "bash .vscode/run-active.sh",
+          "python": "bash .vscode/run-active.sh",
+          "pascal": "bash .vscode/run-active.sh",
+          "csharp": "bash .vscode/run-active.sh"
+        }
+      }
+    }
+  }
+}

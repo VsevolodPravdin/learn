@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "ms-vsliveshare.vsliveshare",
+    "ms-vscode.cpptools",
+    "ms-dotnettools.csharp",
+    "vscjava.vscode-java-pack",
+    "golang.Go",
+    "ms-python.python",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "alefragnani.pascal",
+    "coolchyni.fpctoolkit",
+    "esbenp.prettier-vscode",
+    "formulahendry.code-runner"
+  ]
+}
